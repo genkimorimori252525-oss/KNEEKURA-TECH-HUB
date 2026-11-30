@@ -20,6 +20,8 @@ Start with [AGENTS.md](AGENTS.md) and [AI-ENTRYPOINT.md](docs/AI-ENTRYPOINT.md).
 
 最初の研究テーマは [階層型指揮・群体知能](departments/ai/multi-agent/HIERARCHICAL-COMMAND-AI-v0.md)（将軍 → 指揮官 → 軽量な兵士）。**現状は設計候補であり、実行環境・モデル学習・実機性能は未実装・未確認。**
 
+**AI BASE（2026-11-30）:** [にーくら汎用AI設計基盤](departments/ai/ai-base/README.md) — 型別のモブ知能設計を実装担当AIが対象MODに合わせて再構築するための研究資産庫。[AI適用手順](departments/ai/ai-base/AI-APPLICATION.md)。設計段階、実機比較は未実施。
+
 ## Minecraft Technology Department
 
 > **Current Minecraft entry point:** [`departments/minecraft/CURRENT-HANDOFF-2026-10-02.md`](departments/minecraft/CURRENT-HANDOFF-2026-10-02.md). **`main` is the authoritative Minecraft/MOD-AI/LAB baseline.** The former standalone KNEEKURA-LAB source is now vendored at `departments/minecraft/lab/` and is the canonical experiment/observation source for new Minecraft MOD-AI work. Knowledge/Core and LAB responsibilities remain separated in code, but they now share one repository and one revision. Historical LAB runs keep their original repository/SHA provenance.
