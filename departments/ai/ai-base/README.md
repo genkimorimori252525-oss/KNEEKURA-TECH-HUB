@@ -63,6 +63,9 @@ AI BASEは行動を決めない。GodotやUnityのように、開発者・実装
 ## AI BASE CORE — 共通最適化設計
 [バニラAI欠点・最適化研究と共通仕様案 v0.1](CORE-OPTIMIZATION-RESEARCH-v0.1.md) を全型の設計入口とする。認知、探索、重要度別周期、予算、制御、記憶、スレッド、計測を扱う。設計候補であって実機での優越は未確認。型を固定実装へ機械的に合わせず、対象別の適用・不採用理由を示す。
 
+## 外部エンジン・最適化技術研究
+[先行エンジン・最適化技術比較（2026-11-30）](ENGINE-REFERENCE-SURVEY-2026-11-30.md) にAzureCortex 1.20.1選択ソース、Lithium対象版設定、gdx-ai scheduler、SmartBrainLib、NPBehave、LimboAI等の比較と採用候補を登録。依存・fork・APIは未決定、性能実測はNOT_RUN。
+
 ## 初期ロードマップ
 B0: 部門入口・型分類・AI適用契約を登録（DOCUMENTATION_CREATED）。
 B0.1: CORE共通最適化仕様案・バニラ欠点調査（DOCUMENTATION_CREATED / 実装・検証 NOT_RUN）。B1以降に適用する。
