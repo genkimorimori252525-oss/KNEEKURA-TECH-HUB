@@ -2,6 +2,9 @@
 日付: 2026-11-30 / DESIGN_CANDIDATE / PERFORMANCE_NOT_VERIFIED / NOT_RUN
 初期適用: Minecraft Java 1.20.1 Forge 47.2.0。現行公開技術は別版の比較材料。これはAI担当者が対象MOD向けに再設計する仕様であり、強制ライブラリ・共通アドオン・全モブ一括パッチではない。
 
+## エンジン方針との関係
+[エンジンとしての設計原則](ENGINE-PRINCIPLES.md) が最上位。以下の最適化は、対象側が定義した行動・目的・選択規則を評価・実行する機構の効率化であり、COREが特定の行動や戦術を決めるための規則ではない。頻度・重要度・予算超過時の行動は対象の定義と許容範囲に従う。数値・手法は候補で、不要な機構は省略可能。
+
 ## 1. 既存の正確な研究を再利用
 - [Mob登録・継承カタログ](../../minecraft/vanilla-ai/MOB-AI-CATALOG-RESEARCH-2026-10-05.md): 固定userdev artifactの79 concrete Mob、13直接Brain.tickサイト。実行時に全Mobが同じAIを通るとはいえない。
 - [Goal/Brain](../../minecraft/vanilla-ai/GOAL-BRAIN-RESEARCH-2026-10-04.md): selectorの優先度・排他・full/reduced cadence、センサーの初期位相と更新間隔、記憶TTL、活動とBehaviorのライフサイクル。既存の対策を再発明しない。
