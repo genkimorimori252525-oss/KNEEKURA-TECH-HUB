@@ -59,3 +59,7 @@ Minecraft部門の[Spore AI/配下48クラスの固定索引・20件の直接Byt
 ### G12制御フラグ競合候補の検証器（2026-10-11）
 
 [SporeのGoalSelector登録372件と、G12実行中Goal snapshotの解析基盤](../minecraft/mods/fungal-infection-spore/GOAL-SNAPSHOT-EVALUATION-2026-10-11.md)を回収した。Witchのpriority4 MOVE/LOOK支援と探索Goal、BruteのTARGETのみの輸送Goalを分離して扱う。Javaから生成した**合成fixture**では同一Selector/共有Flagの候補6組を見つけるが、原作ゲームでの衝突は未観測。将軍AIには、タスク優先度とUnitの制御資源（MOVE/LOOK/Target/WorldMutation）を分ける必要があるという**設計候補**にとどめる。
+
+## AI BASE（2026-11-30）
+
+[AI BASEの設計基盤・型カタログ・ロードマップ](ai-base/README.md) と [実装AI向け適用契約](ai-base/AI-APPLICATION.md) を新規登録。既存A1〜A6の研究を再利用し、B1（近接・遠距離・回避の型カード）を初期研究候補とする。B0文書登録のみ完了、B1以降の実装・実験は未実施。
