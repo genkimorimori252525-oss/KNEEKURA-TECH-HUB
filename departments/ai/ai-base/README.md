@@ -60,8 +60,12 @@ KNEEKURAのMinecraft MOD制作において、従来のモブAIを上回る意思
 - [Minecraft MOD-AI](../../minecraft/mod-ai/README.md) は開発支援、[LAB](../../minecraft/CURRENT-HANDOFF-2026-10-02.md) は実験・観測。AI BASEは知能設計を所有する。
 - [既存研究手順](../RESEARCH-WORKFLOW.md) に従い、外部由来の技術は版/出典/ライセンス/根拠を記録。独立設計とコピーを混同しない。
 
+## AI BASE CORE — 共通最適化設計
+[バニラAI欠点・最適化研究と共通仕様案 v0.1](CORE-OPTIMIZATION-RESEARCH-v0.1.md) を全型の設計入口とする。認知、探索、重要度別周期、予算、制御、記憶、スレッド、計測を扱う。設計候補であって実機での優越は未確認。型を固定実装へ機械的に合わせず、対象別の適用・不採用理由を示す。
+
 ## 初期ロードマップ
 B0: 部門入口・型分類・AI適用契約を登録（DOCUMENTATION_CREATED）。
+B0.1: CORE共通最適化仕様案・バニラ欠点調査（DOCUMENTATION_CREATED / 実装・検証 NOT_RUN）。B1以降に適用する。
 B1: melee / ranged / evasion の独立カードを作り、代表的なバニラAIと比較する（PLANNED）。
 B2: 1体のKNEEKURAモブで対象専用実装と同条件比較（PLANNED）。
 B3: squad / commander と軽量化の群体負荷実験（PLANNED）。
