@@ -9,7 +9,7 @@ Minecraftなど個別製品から独立して、人工知能の**意思決定・
 
 ## AI BASE — にーくら汎用AI設計基盤（2026-11-30設立）
 
-[AI BASE](ai-base/README.md) はKNEEKURA向けのモブ知能を型別に設計し、[実装担当AIが対象MODへ再構成して適用する](ai-base/AI-APPLICATION.md)ための研究・設計資産庫。既存MODの完全移植、強制アドオン、全モブ共通ランタイムとは異なる。既存の基礎AI・群体・学習・評価を活用し、Minecraft部門の具体的な実装・LAB検証とは役割を分ける。現段階は設計基盤のみで、実機比較は未実施。
+[AI BASE](ai-base/README.md) はKNEEKURA向けの[行動方針を決めないモブAI制作エンジン](ai-base/ENGINE-PRINCIPLES.md)。開発者・[実装担当AI](ai-base/AI-APPLICATION.md) が認知・記憶・行動・判断規則を自由に定義、変更、拡張するための共通機構を目指す。型は任意、強制アドオンや既存MODの完全移植ではない。既存の基礎AI・群体・学習・評価を活用し、Minecraft部門の具体的な実装・LAB検証とは役割を分ける。現段階は設計基盤のみで、実機比較は未実施。
 
 ## 研究カテゴリ
 
